@@ -39,6 +39,4 @@ Consulte o arquivo compilacao.txt.
 
 Os arquivos de entrada estão na pasta testes/.
 
-## Autoria
 
-Projeto acadêmico individual - Estrutura de Dados.

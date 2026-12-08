@@ -1,0 +1,12 @@
+
+CIDADE Aracaju
+CIDADE Maceio
+CIDADE Recife
+CIDADE Natal
+ESTRADA Aracaju Maceio 120
+ESTRADA Maceio Recife 250
+VIZINHOS Natal
+ALCANCE Aracaju
+ROTA Aracaju Natal
+REGIOES
+FIM
